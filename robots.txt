@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://etcheparedev.github.io/pausita-site/sitemap.xml
