@@ -1,11 +1,212 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://etcheparedev.github.io/pausita-site/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/es/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/pt/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/zh/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/fr/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/de/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/it/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/ja/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/"/>
   </url>
   <url>
     <loc>https://etcheparedev.github.io/pausita-site/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/es/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/pt/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/zh/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/fr/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/de/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/it/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+  </url>
+  <url>
+    <loc>https://etcheparedev.github.io/pausita-site/ja/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://etcheparedev.github.io/pausita-site/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://etcheparedev.github.io/pausita-site/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://etcheparedev.github.io/pausita-site/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://etcheparedev.github.io/pausita-site/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://etcheparedev.github.io/pausita-site/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://etcheparedev.github.io/pausita-site/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://etcheparedev.github.io/pausita-site/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://etcheparedev.github.io/pausita-site/privacy/"/>
   </url>
 </urlset>

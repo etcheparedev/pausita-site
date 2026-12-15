@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
     GitHub Pages serves this page for any missing path, at any depth (for example
     /pausita-site/a/b/c). Relative paths would then resolve against the wrong folder, so this
     one page pins its base to the site root. It only points at this site, never a third party.
+    It has no hreflang alternates: it is not indexed (noindex) and has no translated copies.
   -->
   <base href="https://etcheparedev.github.io/pausita-site/">
   <title>Page not found | Pausita</title>
@@ -22,38 +23,50 @@
 <body>
   <a class="skip-link" href="404.html#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="index.html">
-        <img src="assets/icons/icon-192.png" alt="" width="40" height="40">
-        <span>Pausita</span>
-      </a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="privacy/index.html">Privacy</a></li>
+  <header class="masthead">
+    <a class="brand" href="index.html">
+      <img src="assets/icons/icon-192.png" alt="" width="36" height="36">
+      <span>Pausita</span>
+    </a>
+    <div class="masthead-tools">
+      <a href="privacy/index.html">Privacy</a>
+      <details class="lang-picker">
+        <summary>
+          <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+          <span class="visually-hidden">Language:</span>
+          <span>English</span>
+        </summary>
+        <ul class="lang-list">
+          <li><a href="index.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="pt/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="zh/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+          <li><a href="fr/index.html" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="it/index.html" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
         </ul>
-      </nav>
+      </details>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="wrap not-found">
-      <img src="assets/icons/icon-192.png" alt="" width="96" height="96">
+    <div class="not-found">
+      <div class="pause-mark" aria-hidden="true">
+        <div class="pause-core"><span></span><span></span></div>
+      </div>
       <h1>Page not found</h1>
       <p>Take a breath. The page you were looking for is not here.</p>
-      <p><a class="button" href="index.html">Go to the home page</a></p>
+      <p><a href="index.html">Go to the home page</a></p>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <ul>
-        <li><a href="privacy/index.html">Privacy policy</a></li>
-        <li>Contact: <a href="mailto:etchepare.dev@gmail.com">etchepare.dev@gmail.com</a></li>
-      </ul>
-      <p>Pausita is made by Netche. &copy; 2026 Netche.</p>
-    </div>
+  <footer class="colophon">
+    <hr class="bars">
+    <ul>
+      <li><a href="privacy/index.html">Privacy policy</a></li>
+    </ul>
+    <p>Pausita is made by Netche. &copy; 2026 Netche.</p>
   </footer>
 </body>
 </html>
